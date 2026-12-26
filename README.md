@@ -182,3 +182,4 @@ Contributions are welcome — read the [Contributing Guide](CONTRIBUTING.md) bef
 ## License
 
 MIT — see [LICENSE](LICENSE) for details.
+
